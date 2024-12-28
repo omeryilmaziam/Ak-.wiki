@@ -6,3 +6,5 @@ Generate high-quality QR codes for free.
 Customize designs to match your brand.
 Share your codes seamlessly for better audience engagement.
 Don’t miss out on leveraging the power of QR codes. Visit https://qr-code.tr today and start creating!
+
+Web sitesi 1: https://youtube4kdownloader.com/ (En yüksek video kalitesi ayarı 4k'dir)
